@@ -2,6 +2,9 @@
 
 https://ibanknatoprad.github.io/csound-live-code/index.html
 
+<img width="956" height="435" alt="image" src="https://github.com/user-attachments/assets/a69fb9e4-5c73-4008-b152-6dc2fe25ad0d" />
+
+
 
 # Live Coding with Csound
 
