@@ -1,5 +1,7 @@
 [Welcome to the csound-live-code wiki!](https://github.com/ibanknatoPrad/csound-live-code/wiki/Home)
 
+[SinusWave.cs](https://github.com/composarc/Unity3D-Coding-Examples/blob/master/coding_examples__unity_project/Assets/P3__Procedural_Audio/Scripts/SinusWave.cs)
+
 https://ibanknatoprad.github.io/csound-live-code/index.html
 
 <img width="956" height="435" alt="image" src="https://github.com/user-attachments/assets/a69fb9e4-5c73-4008-b152-6dc2fe25ad0d" />
